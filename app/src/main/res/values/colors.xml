@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="chocano_crema">#FFF8E7</color>
+    <color name="chocano_crema_oscuro">#F3E5C8</color>
+    <color name="chocano_rojo">#C62828</color>
+    <color name="chocano_rojo_oscuro">#8E0000</color>
+    <color name="chocano_blanco">#FFFFFF</color>
+    <color name="chocano_texto_oscuro">#2B1E19</color>
+</resources>

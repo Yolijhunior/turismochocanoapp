@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="54dp"
+    android:viewportWidth="96"
+    android:viewportHeight="54">
+    <!-- Líneas de velocidad izquierda -->
+    <path android:fillColor="#F5A3A3" android:pathData="M2,18h10v3H2z" />
+    <path android:fillColor="#F5A3A3" android:pathData="M0,25h12v3H0z" />
+    <path android:fillColor="#F5A3A3" android:pathData="M4,32h8v3H4z" />
+    <!-- Carrocería roja -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M18,10h62c4.4,0 8,3.6 8,8v18c0,2.2 -1.8,4 -4,4H16c-2.2,0 -4,-1.8 -4,-4V16C12,12.7 14.7,10 18,10z" />
+    <!-- Ventanas -->
+    <path android:fillColor="#FFFFFF" android:pathData="M20,16h11v9H20z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M34,16h11v9H34z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M48,16h11v9H48z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M62,16h11v9H62z" />
+    <path android:fillColor="#FFFFFF" android:pathData="M76,16h7v11h-7z" />
+    <!-- Llantas -->
+    <path android:fillColor="#424242" android:pathData="M28,41m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path android:fillColor="#E0E0E0" android:pathData="M28,41m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+    <path android:fillColor="#424242" android:pathData="M72,41m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+    <path android:fillColor="#E0E0E0" android:pathData="M72,41m-2.5,0a2.5,2.5 0,1 1,5 0a2.5,2.5 0,1 1,-5 0" />
+</vector>

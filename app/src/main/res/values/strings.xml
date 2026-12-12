@@ -1,0 +1,40 @@
+<resources>
+    <string name="app_name">Turismo Chocano</string>
+    <string name="nombre_turismo_chocano">TURISMO CHOCANO</string>
+    <string name="eslogan_chocano">Calidad, Servicio y Puntualidad</string>
+    <string name="bienvenida_splash">¡Bienvenido a Turismo Chocano!</string>
+    <string name="cd_logo_chocano">Logo de Transportes Turismo Chocano</string>
+    <string name="home_saludo_prefijo">¡Hola,</string>
+    <string name="home_subtitulo_dashboard">Panel Operativo - Turismo Chocano</string>
+    <string name="menu_titulo_panel">Menú de Opciones</string>
+    <string name="opcion_mi_perfil">Mi Perfil</string>
+    <string name="opcion_reservar_asiento">Vender / Reservar Asiento</string>
+    <string name="opcion_pasajes_hoy">Pasajes Vendidos de Hoy</string>
+    <string name="opcion_calcular_salario">Calcular Salario</string>
+    <string name="opcion_encomiendas">Encomiendas</string>
+    <string name="opcion_acerca_de">Acerca de</string>
+    <string name="opcion_cerrar_sesion">Cerrar Sesión</string>
+    <string name="cd_abrir_menu">Abrir menú de opciones</string>
+    <string name="cd_cerrar_menu">Cerrar menú de opciones</string>
+    <!-- Login y Registro -->
+    <string name="subtitulo_login">Plataforma de Viajes y Encomiendas</string>
+    <string name="subtitulo_registro">Crea tu nueva cuenta</string>
+    <string name="label_nombre_completo">Nombre Completo</string>
+    <string name="hint_nombre_completo">Ej. Yoli Yma</string>
+    <string name="label_correo">Correo Electrónico</string>
+    <string name="hint_correo">correo@turismochocano.pe</string>
+    <string name="label_contrasena">Contraseña</string>
+    <string name="hint_contrasena">Mínimo 6 caracteres</string>
+    <string name="btn_iniciar_sesion">Iniciar Sesión</string>
+    <string name="btn_registrarse">Registrarse</string>
+    <string name="ir_a_registro">¿No tienes cuenta? Regístrate aquí</string>
+    <string name="ir_a_login">¿Ya tienes cuenta? Inicia sesión</string>
+
+    <!-- Validaciones -->
+    <string name="err_nombre_vacio">Ingresa tu nombre completo</string>
+    <string name="err_nombre_corto">El nombre debe tener al menos 3 caracteres</string>
+    <string name="err_correo_vacio">Ingresa tu correo electrónico</string>
+    <string name="err_correo_invalido">Ingresa un correo válido</string>
+    <string name="err_contrasena_vacia">Ingresa tu contraseña</string>
+    <string name="err_contrasena_corta">La contraseña debe tener al menos 6 caracteres</string>
+</resources>
